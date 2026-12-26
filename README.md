@@ -32,10 +32,19 @@ Grand Total
 
 
 ### Schematic Editor
-![Schematic View](images/schematic.png)
+![Schematic View](schematic.png)
 
 ### PCB Layout Editor
-![PCB Layout View](images/pcb-layout.png)
+![PCB Layout View](pcb-layout.png)
 
 ### 3D Viewer Render
-![3D Render View](images/3d-viewer.png)
+![3D Render View](3d-viewer.png)
+
+The PCB is meant to slot into the depression pictured below:
+
+###Slot
+![3D Render View](Slot.png)
+
+Refer to the following Printable link for the model:
+
+https://www.printables.com/model/1979385-nfc_tree
